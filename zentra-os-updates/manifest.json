@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "version": "0.3",
+  "minimum_version": "0.1",
+  "release_notes": [
+    "Nouvelle application Zentra Store : installez et désinstallez Steam et Discord en un clic",
+    "Fiches des logiciels avec captures d'écran",
+    "Zentra Update met aussi à jour les applications Flatpak"
+  ],
+  "updates": [
+    {
+      "action": "add",
+      "source": "updates/wallpapers/ZentraAurore/metadata.json",
+      "destination": "/usr/share/wallpapers/ZentraAurore/metadata.json",
+      "sha256": "3d5210eaf06f20add947d9177b2b19dc131337ffa743e2a6901b6e19fd7e4a5b",
+      "size": 180
+    },
+    {
+      "action": "add",
+      "source": "updates/wallpapers/ZentraAurore/images/1920x1080.png",
+      "destination": "/usr/share/wallpapers/ZentraAurore/contents/images/1920x1080.png",
+      "sha256": "541aa21c173815540810cb39fc75745914fa3a98539b129b01429c1f05a449de",
+      "size": 702018
+    },
+    {
+      "action": "add",
+      "source": "updates/wallpapers/ZentraAurore/images/2560x1440.png",
+      "destination": "/usr/share/wallpapers/ZentraAurore/contents/images/2560x1440.png",
+      "sha256": "283462a3925c01414bcda012ffaf239840d34ea594433d5d531ce640b250b56f",
+      "size": 1413314
+    },
+    {
+      "action": "add",
+      "source": "updates/wallpapers/ZentraAurore/images/3840x2160.png",
+      "destination": "/usr/share/wallpapers/ZentraAurore/contents/images/3840x2160.png",
+      "sha256": "c2df5de7d10a3feb11fde8e301ca44d409b997b7a08a69a007a89f744cb75fcc",
+      "size": 2668273
+    },
+    {
+      "action": "add",
+      "source": "updates/wallpapers/ZentraAurore/images_dark/1920x1080.png",
+      "destination": "/usr/share/wallpapers/ZentraAurore/contents/images_dark/1920x1080.png",
+      "sha256": "da4c2531ba3a61b0ece6632ebea1ec6945b32f5811b03715ccc282a37c8c92b3",
+      "size": 712286
+    },
+    {
+      "action": "add",
+      "source": "updates/wallpapers/ZentraAurore/images_dark/2560x1440.png",
+      "destination": "/usr/share/wallpapers/ZentraAurore/contents/images_dark/2560x1440.png",
+      "sha256": "5f4e930b3a786f0599af91962eb5bf0d9e2b371172f01275566e8938843fec7a",
+      "size": 1405044
+    },
+    {
+      "action": "add",
+      "source": "updates/wallpapers/ZentraAurore/images_dark/3840x2160.png",
+      "destination": "/usr/share/wallpapers/ZentraAurore/contents/images_dark/3840x2160.png",
+      "sha256": "bfdac34a88da306f3760ff6674bf1f814a603bf0003681ec250e86e43ad1839a",
+      "size": 2647924
+    },
+    {
+      "action": "install_package",
+      "source": "updates/packages/zentra-branding_0.3_all.deb",
+      "sha256": "3537e2b179477184a3b11fef3999f7a3310dfdf41dc6c5342972fafd8484c196",
+      "size": 10539856
+    },
+    {
+      "action": "install_package",
+      "source": "updates/packages/zentra-desktop-settings_0.3_all.deb",
+      "sha256": "f983ddafeeed5efc075d78ef7b07c3cb8295ce1e514b1ee0666876da363ea8ca",
+      "size": 1463052
+    },
+    {
+      "action": "install_package",
+      "source": "updates/packages/zentra-update_0.3_all.deb",
+      "sha256": "a40997f00fefd4cadf67fa650995e9ebc215435c45f616fb06f5653e392b202a",
+      "size": 25144
+    },
+    {
+      "action": "install_package",
+      "source": "updates/packages/zentra-store_0.3_all.deb",
+      "sha256": "947e7d5b79d17f4fc7e6b3df59360988a09a799c4999c1a3b9da8ff4eddf1e50",
+      "size": 14884
+    }
+  ]
+}
