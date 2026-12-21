@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "version": "0.2",
+  "minimum_version": "0.1",
+  "release_notes": [
+    "EXEMPLE : ajout de deux fonds d'écran",
+    "EXEMPLE : installation d'un paquet Debian"
+  ],
+  "updates": [
+    {
+      "action": "add",
+      "source": "updates/wallpapers/wallpaper1.jpg",
+      "destination": "/usr/share/wallpapers/ZentraExtra/contents/images/1920x1080.jpg"
+    },
+    {
+      "action": "replace",
+      "source": "updates/themes/ZentraLight.colors",
+      "destination": "/usr/share/zentra/updates/color-schemes/ZentraLight.colors"
+    },
+    {
+      "action": "delete",
+      "destination": "/usr/share/wallpapers/ZentraExtra/contents/images/1920x1080.jpg"
+    },
+    {
+      "action": "install_package",
+      "package": "gamemode"
+    },
+    {
+      "action": "install_package",
+      "source": "updates/packages/zentra-branding_0.2_all.deb"
+    }
+  ]
+}
