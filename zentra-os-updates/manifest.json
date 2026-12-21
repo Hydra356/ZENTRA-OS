@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "version": "0.2",
+  "minimum_version": "0.1",
+  "release_notes": [
+    "Nouveau fond d'écran ZENTRA Aurore, en version claire et sombre",
+    "ZENTRA OS passe en version 0.2",
+    "Zentra Update installe les paquets ZENTRA ensemble, en une seule opération"
+  ],
+  "updates": [
+    {
+      "action": "add",
+      "source": "updates/wallpapers/ZentraAurore/metadata.json",
+      "destination": "/usr/share/wallpapers/ZentraAurore/metadata.json",
+      "sha256": "3d5210eaf06f20add947d9177b2b19dc131337ffa743e2a6901b6e19fd7e4a5b",
+      "size": 180
+    },
+    {
+      "action": "add",
+      "source": "updates/wallpapers/ZentraAurore/images/1920x1080.png",
+      "destination": "/usr/share/wallpapers/ZentraAurore/contents/images/1920x1080.png",
+      "sha256": "541aa21c173815540810cb39fc75745914fa3a98539b129b01429c1f05a449de",
+      "size": 702018
+    },
+    {
+      "action": "add",
+      "source": "updates/wallpapers/ZentraAurore/images/2560x1440.png",
+      "destination": "/usr/share/wallpapers/ZentraAurore/contents/images/2560x1440.png",
+      "sha256": "283462a3925c01414bcda012ffaf239840d34ea594433d5d531ce640b250b56f",
+      "size": 1413314
+    },
+    {
+      "action": "add",
+      "source": "updates/wallpapers/ZentraAurore/images/3840x2160.png",
+      "destination": "/usr/share/wallpapers/ZentraAurore/contents/images/3840x2160.png",
+      "sha256": "c2df5de7d10a3feb11fde8e301ca44d409b997b7a08a69a007a89f744cb75fcc",
+      "size": 2668273
+    },
+    {
+      "action": "add",
+      "source": "updates/wallpapers/ZentraAurore/images_dark/1920x1080.png",
+      "destination": "/usr/share/wallpapers/ZentraAurore/contents/images_dark/1920x1080.png",
+      "sha256": "da4c2531ba3a61b0ece6632ebea1ec6945b32f5811b03715ccc282a37c8c92b3",
+      "size": 712286
+    },
+    {
+      "action": "add",
+      "source": "updates/wallpapers/ZentraAurore/images_dark/2560x1440.png",
+      "destination": "/usr/share/wallpapers/ZentraAurore/contents/images_dark/2560x1440.png",
+      "sha256": "5f4e930b3a786f0599af91962eb5bf0d9e2b371172f01275566e8938843fec7a",
+      "size": 1405044
+    },
+    {
+      "action": "add",
+      "source": "updates/wallpapers/ZentraAurore/images_dark/3840x2160.png",
+      "destination": "/usr/share/wallpapers/ZentraAurore/contents/images_dark/3840x2160.png",
+      "sha256": "bfdac34a88da306f3760ff6674bf1f814a603bf0003681ec250e86e43ad1839a",
+      "size": 2647924
+    },
+    {
+      "action": "install_package",
+      "source": "updates/packages/zentra-branding_0.2_all.deb",
+      "sha256": "2c2bc9b52ad6e6eb4234a9b70480a11c9c72d08d19d2d31e229a473ba5d87193",
+      "size": 10539844
+    },
+    {
+      "action": "install_package",
+      "source": "updates/packages/zentra-desktop-settings_0.2_all.deb",
+      "sha256": "4cf67022996c47acf37cb2125432f1119a480eabbb2c13666774a582bd4cbe22",
+      "size": 1463048
+    },
+    {
+      "action": "install_package",
+      "source": "updates/packages/zentra-update_0.2_all.deb",
+      "sha256": "d5cbcf555aa49fe3fdb13531cb98eeadd05239b714b95d3c2929a7b8df79ad43",
+      "size": 24184
+    }
+  ]
+}
